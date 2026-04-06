@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI in Development — หลักการทำงานของ AI</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Noto+Sans+Thai:wght@300;400;600;700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── HERO ── -->
+  <header class="hero">
+    <div class="hero__grid-bg" aria-hidden="true"></div>
+    <div class="scanline" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <div class="badge">ARTIFICIAL INTELLIGENCE</div>
+      <h1 class="hero__title">
+        <span class="title-line">หลักการ</span>
+        <span class="title-line accent">ทำงานของ AI</span>
+        <span class="title-line sub">ในการพัฒนาซอฟต์แวร์</span>
+      </h1>
+      <p class="hero__desc">
+        เข้าใจว่า AI ช่วยนักพัฒนาได้อย่างไร ตั้งแต่การเขียนโค้ด ไปจนถึงการ Deploy บน GitHub
+      </p>
+      <div class="hero__cta">
+        <a href="#faq" class="btn btn--primary">ดู FAQ ทั้งหมด</a>
+        <a href="#how-it-works" class="btn btn--ghost">หลักการทำงาน</a>
+      </div>
+    </div>
+
+    <div class="hero__visual" aria-hidden="true">
+      <div class="neural-ring ring-1"></div>
+      <div class="neural-ring ring-2"></div>
+      <div class="neural-ring ring-3"></div>
+      <div class="core-dot"></div>
+      <div class="data-stream s1"></div>
+      <div class="data-stream s2"></div>
+      <div class="data-stream s3"></div>
+    </div>
+  </header>
+
+  <!-- ── HOW IT WORKS ── -->
+  <section id="how-it-works" class="how-section">
+    <div class="container">
+      <h2 class="section-title">AI ทำงานอย่างไรในกระบวนการพัฒนา?</h2>
+      <div class="steps-grid">
+
+        <div class="step-card" data-step="01">
+          <div class="step-icon">⚙️</div>
+          <h3>รับ Input</h3>
+          <p>AI รับคำสั่งจากนักพัฒนา เช่น Prompt หรือโค้ดที่ต้องการแก้ไข แล้วประมวลผลผ่าน Neural Network</p>
+        </div>
+
+        <div class="step-card" data-step="02">
+          <div class="step-icon">🧠</div>
+          <h3>ประมวลผล</h3>
+          <p>โมเดลภาษา (LLM) วิเคราะห์บริบท เปรียบเทียบกับข้อมูลที่เรียนรู้มา แล้วสร้างคำตอบที่เหมาะสมที่สุด</p>
+        </div>
+
+        <div class="step-card" data-step="03">
+          <div class="step-icon">💻</div>
+          <h3>สร้างโค้ด</h3>
+          <p>AI สร้างโค้ด HTML/CSS/JS หรือภาษาอื่นๆ พร้อมคำอธิบาย ตาม Best Practice และ Pattern ที่เหมาะสม</p>
+        </div>
+
+        <div class="step-card" data-step="04">
+          <div class="step-icon">🚀</div>
+          <h3>Deploy บน GitHub</h3>
+          <p>นักพัฒนา Push โค้ดขึ้น GitHub และเปิดใช้ GitHub Pages เพื่อ Host เว็บไซต์โดยไม่ต้องมี Server</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FAQ ── -->
+  <section id="faq" class="faq-section">
+    <div class="container">
+      <div class="faq-header">
+        <h2 class="section-title">คำถามที่พบบ่อย <span class="accent-text">FAQ</span></h2>
+        <p class="section-desc">ทุกข้อสงสัยเกี่ยวกับการใช้ AI พัฒนาเว็บไซต์และ Deploy ขึ้น GitHub</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="faq-tabs" role="tablist">
+        <button class="tab active" data-filter="all" role="tab">ทั้งหมด</button>
+        <button class="tab" data-filter="ai-basics" role="tab">AI พื้นฐาน</button>
+        <button class="tab" data-filter="coding" role="tab">การเขียนโค้ด</button>
+        <button class="tab" data-filter="github" role="tab">GitHub</button>
+        <button class="tab" data-filter="vscode" role="tab">VS Code</button>
+      </div>
+
+      <div class="faq-list" id="faqList">
+
+        <!-- AI Basics -->
+        <div class="faq-item" data-category="ai-basics">
+          <button class="faq-question" aria-expanded="false">
+            <span>AI คืออะไร และมันช่วยนักพัฒนาได้อย่างไร?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>AI (Artificial Intelligence) หรือปัญญาประดิษฐ์ คือระบบที่สามารถเรียนรู้และตัดสินใจได้คล้ายมนุษย์ สำหรับนักพัฒนา AI ช่วยได้หลายด้าน:</p>
+            <ul>
+              <li>🔹 <strong>เขียนโค้ดอัตโนมัติ</strong> — สร้าง Component, Function หรือ Boilerplate ให้ทันที</li>
+              <li>🔹 <strong>Debug โค้ด</strong> — วิเคราะห์และหา Error พร้อมแนะแนวทางแก้ไข</li>
+              <li>🔹 <strong>อธิบายโค้ด</strong> — แปลงโค้ดซับซ้อนให้เป็นภาษาธรรมดาที่เข้าใจง่าย</li>
+              <li>🔹 <strong>ออกแบบ UI/UX</strong> — แนะนำ Layout และ Design Pattern ที่เหมาะสม</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="faq-item" data-category="ai-basics">
+          <button class="faq-question" aria-expanded="false">
+            <span>LLM (Large Language Model) ทำงานอย่างไร?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>LLM คือโมเดล AI ที่ฝึกฝนจากข้อความปริมาณมหาศาล ใช้สถาปัตยกรรม <strong>Transformer</strong> ในการเรียนรู้ความสัมพันธ์ระหว่างคำและประโยค</p>
+            <p>เมื่อคุณป้อน Prompt เข้าไป โมเดลจะ:</p>
+            <ol>
+              <li>แปลงข้อความเป็น Token (ชิ้นส่วนของคำ)</li>
+              <li>คำนวณความน่าจะเป็นของคำที่ตามมา</li>
+              <li>สร้างคำตอบแบบ Token ต่อ Token จนสมบูรณ์</li>
+            </ol>
+            <p>ตัวอย่าง AI ที่นิยมใช้ในการพัฒนา: <strong>GitHub Copilot, Claude, ChatGPT, Gemini</strong></p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-category="ai-basics">
+          <button class="faq-question" aria-expanded="false">
+            <span>AI สามารถเขียนโค้ดได้ทั้งหมดโดยที่เราไม่ต้องทำอะไรเลยได้ไหม?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>ยังไม่สามารถทำได้ 100% ในตอนนี้ครับ AI เป็น <strong>"เครื่องมือช่วย"</strong> ไม่ใช่การทดแทนนักพัฒนา เพราะ:</p>
+            <ul>
+              <li>⚠️ AI อาจสร้างโค้ดที่ <strong>ดูถูกต้อง แต่มี Bug</strong> ซ่อนอยู่</li>
+              <li>⚠️ ต้องการบริบทของ Business Logic ที่ AI ไม่รู้</li>
+              <li>⚠️ การ Review และ Test โค้ดยังต้องการมนุษย์</li>
+              <li>✅ แต่ AI ช่วยเพิ่ม Productivity ได้มากถึง <strong>2-5 เท่า</strong></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Coding -->
+        <div class="faq-item" data-category="coding">
+          <button class="faq-question" aria-expanded="false">
+            <span>จะใช้ AI เขียน HTML, CSS, JS ได้อย่างไรให้มีประสิทธิภาพ?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>เทคนิคการเขียน Prompt ที่ดีสำหรับการสร้างเว็บ:</p>
+            <div class="code-block">
+              <span class="code-label">ตัวอย่าง Prompt ที่ดี</span>
+              <code>สร้างเว็บ Landing Page เกี่ยวกับ AI
+ใช้สี Dark Theme (#0a0a0f, #00ff88)
+มี Section: Hero, Features, FAQ
+Responsive บน Mobile
+ใส่ Animation เมื่อ Scroll</code>
+            </div>
+            <p>หลักการสำคัญ: ยิ่ง Prompt <strong>ละเอียดและชัดเจน</strong> ผลลัพธ์จะยิ่งตรงตามต้องการมากขึ้น</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-category="coding">
+          <button class="faq-question" aria-expanded="false">
+            <span>AI ช่วย Debug โค้ดอย่างไร?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>วิธีใช้ AI Debug โค้ดอย่างมีประสิทธิภาพ:</p>
+            <ol>
+              <li><strong>วาง Error Message</strong> ทั้งหมดใน Prompt</li>
+              <li><strong>แนบโค้ดที่มีปัญหา</strong> พร้อม Context รอบข้าง</li>
+              <li>บอก <strong>สิ่งที่คาดหวัง vs สิ่งที่เกิดขึ้นจริง</strong></li>
+              <li>ระบุ Environment เช่น Browser, Node.js Version</li>
+            </ol>
+            <div class="code-block">
+              <span class="code-label">ตัวอย่าง</span>
+              <code>โค้ดนี้ Error: "Cannot read property 'map' of undefined"
+[วางโค้ดที่นี่]
+คาดหวังให้แสดง List ของ Items
+รันบน Chrome + Node 18</code>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item" data-category="coding">
+          <button class="faq-question" aria-expanded="false">
+            <span>ควรใช้ Extension AI ใดใน VS Code?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Extension AI ยอดนิยมสำหรับ VS Code:</p>
+            <ul>
+              <li>🤖 <strong>GitHub Copilot</strong> — ยอดนิยมที่สุด, Auto-complete โค้ด, มีค่าใช้จ่าย (Free สำหรับนักศึกษา)</li>
+              <li>🤖 <strong>Codeium</strong> — ฟรี, ทำงานคล้าย Copilot, รองรับหลายภาษา</li>
+              <li>🤖 <strong>Tabnine</strong> — AI ที่เน้น Privacy, รันได้ทั้ง Cloud และ Local</li>
+              <li>🤖 <strong>Claude Dev / Continue</strong> — ใช้ Claude AI ช่วย Coding แบบ Chat ใน VS Code</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- GitHub -->
+        <div class="faq-item" data-category="github">
+          <button class="faq-question" aria-expanded="false">
+            <span>จะ Deploy เว็บขึ้น GitHub Pages ได้อย่างไร?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>ขั้นตอน Deploy เว็บขึ้น GitHub Pages:</p>
+            <div class="steps-inline">
+              <div class="step-inline">
+                <span class="step-num">1</span>
+                <div>
+                  <strong>สร้าง Repository ใหม่</strong>
+                  <p>ไปที่ github.com → New Repository → ตั้งชื่อ</p>
+                </div>
+              </div>
+              <div class="step-inline">
+                <span class="step-num">2</span>
+                <div>
+                  <strong>Push โค้ดขึ้น GitHub</strong>
+                  <div class="code-block mini">
+                    <code>git init
+git add .
+git commit -m "first commit"
+git remote add origin [URL]
+git push -u origin main</code>
+                  </div>
+                </div>
+              </div>
+              <div class="step-inline">
+                <span class="step-num">3</span>
+                <div>
+                  <strong>เปิด GitHub Pages</strong>
+                  <p>Settings → Pages → Source: Deploy from branch → main → Save</p>
+                </div>
+              </div>
+              <div class="step-inline">
+                <span class="step-num">4</span>
+                <div>
+                  <strong>รอ 1-2 นาที</strong>
+                  <p>เว็บจะขึ้นที่ <code>https://username.github.io/repo-name</code></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item" data-category="github">
+          <button class="faq-question" aria-expanded="false">
+            <span>GitHub Copilot คืออะไร และต่างจาก ChatGPT อย่างไร?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>เปรียบเทียบโดยตรง:</p>
+            <table class="compare-table">
+              <thead>
+                <tr><th>ฟีเจอร์</th><th>GitHub Copilot</th><th>ChatGPT</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>ทำงานใน VS Code</td><td>✅ Built-in</td><td>❌ ต้องเปิดเบราว์เซอร์</td></tr>
+                <tr><td>เข้าใจไฟล์ทั้งโปรเจกต์</td><td>✅</td><td>❌ ต้องวางโค้ดเอง</td></tr>
+                <tr><td>Auto-complete ขณะพิมพ์</td><td>✅</td><td>❌</td></tr>
+                <tr><td>ความสามารถสนทนา</td><td>⚡ จำกัด</td><td>✅ ดีกว่า</td></tr>
+                <tr><td>ราคา</td><td>$10/เดือน</td><td>Free / $20+</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="faq-item" data-category="github">
+          <button class="faq-question" aria-expanded="false">
+            <span>ถ้าโค้ด Conflict บน GitHub จะแก้ไขอย่างไร?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>วิธีแก้ Merge Conflict ด้วยความช่วยเหลือจาก AI:</p>
+            <ol>
+              <li>รัน <code>git status</code> เพื่อดูไฟล์ที่ Conflict</li>
+              <li>เปิดไฟล์ที่มี <code>&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD</code> ... <code>&gt;&gt;&gt;&gt;&gt;&gt;&gt;</code></li>
+              <li><strong>วางโค้ด Conflict ทั้งหมดให้ AI</strong> แล้วบอกว่าต้องการผลลัพธ์อะไร</li>
+              <li>AI จะรวมโค้ดให้อย่างถูกต้อง</li>
+              <li>รัน <code>git add . && git commit -m "resolve conflict"</code></li>
+            </ol>
+          </div>
+        </div>
+
+        <!-- VS Code -->
+        <div class="faq-item" data-category="vscode">
+          <button class="faq-question" aria-expanded="false">
+            <span>VS Code Extensions ไหนที่ควรติดตั้งสำหรับนักพัฒนาเว็บ?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Extension ที่แนะนำสำหรับการพัฒนาเว็บ:</p>
+            <ul>
+              <li>🔵 <strong>Live Server</strong> — ดูผลลัพธ์ HTML ทันทีโดยไม่ต้อง Refresh</li>
+              <li>🟡 <strong>Prettier</strong> — จัดฟอร์แมตโค้ดอัตโนมัติ</li>
+              <li>🟢 <strong>ESLint</strong> — ตรวจสอบ JavaScript Error</li>
+              <li>🔴 <strong>GitLens</strong> — ดู Git History และ Blame ใน Editor</li>
+              <li>🟣 <strong>Auto Rename Tag</strong> — เปลี่ยน Tag HTML ทั้ง Opening และ Closing พร้อมกัน</li>
+              <li>🤖 <strong>GitHub Copilot / Codeium</strong> — AI Assistant</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="faq-item" data-category="vscode">
+          <button class="faq-question" aria-expanded="false">
+            <span>จะตั้งค่า VS Code ให้ทำงานกับ GitHub ได้อย่างไร?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>การตั้งค่า VS Code + GitHub ครั้งแรก:</p>
+            <div class="code-block">
+              <span class="code-label">Terminal ใน VS Code</span>
+              <code># ติดตั้ง Git ก่อน (ถ้ายังไม่มี)
+# ดาวน์โหลดจาก git-scm.com
+
+# ตั้งค่าชื่อและอีเมล
+git config --global user.name "ชื่อของคุณ"
+git config --global user.email "email@example.com"
+
+# Login GitHub ใน VS Code
+# กด Ctrl+Shift+P → "Git: Clone"
+# หรือคลิก Source Control icon ด้านซ้าย</code>
+            </div>
+            <p>VS Code มี <strong>Built-in Git GUI</strong> ทำให้ไม่ต้องพิมพ์ Command ทุกครั้ง</p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-category="vscode">
+          <button class="faq-question" aria-expanded="false">
+            <span>Shortcut สำคัญใน VS Code ที่ควรรู้มีอะไรบ้าง?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Shortcut ที่ใช้บ่อยที่สุด:</p>
+            <div class="shortcut-grid">
+              <div class="shortcut-item"><kbd>Ctrl + P</kbd><span>เปิดไฟล์รวดเร็ว</span></div>
+              <div class="shortcut-item"><kbd>Ctrl + Shift + P</kbd><span>Command Palette</span></div>
+              <div class="shortcut-item"><kbd>Ctrl + /</kbd><span>Comment โค้ด</span></div>
+              <div class="shortcut-item"><kbd>Alt + ↑↓</kbd><span>ย้ายบรรทัด</span></div>
+              <div class="shortcut-item"><kbd>Ctrl + D</kbd><span>Select คำเดียวกัน</span></div>
+              <div class="shortcut-item"><kbd>Ctrl + `</kbd><span>เปิด Terminal</span></div>
+              <div class="shortcut-item"><kbd>Ctrl + Z</kbd><span>Undo</span></div>
+              <div class="shortcut-item"><kbd>F12</kbd><span>Go to Definition</span></div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /faq-list -->
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="footer-logo">AI<span class="accent">DEV</span></span>
+          <p>คู่มือการใช้ AI ในการพัฒนาเว็บสำหรับนักพัฒนาไทย</p>
+        </div>
+        <div class="footer-links">
+          <h4>เนื้อหา</h4>
+          <a href="#how-it-works">หลักการทำงาน</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="footer-links">
+          <h4>เครื่องมือ</h4>
+          <a href="https://code.visualstudio.com" target="_blank" rel="noopener">VS Code</a>
+          <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://pages.github.com" target="_blank" rel="noopener">GitHub Pages</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>สร้างด้วย ❤️ และ AI — พร้อมรันบน GitHub Pages</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="กลับด้านบน">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
